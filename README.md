@@ -1,0 +1,2 @@
+# learning-finops
+Learning FinOps
